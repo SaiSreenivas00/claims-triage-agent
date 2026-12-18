@@ -101,12 +101,19 @@ docker run --rm -e OPENAI_API_KEY claims-triage --provider openai --model <model
 - **Guardrail overrides**: how often the rules had to correct the model.
 - **Average seconds per claim**.
 
-| Run | Extraction accuracy | Route accuracy | Flag accuracy | Notes |
-|---|---|---|---|---|
-| Mock (rule-based, no LLM) | 80% | 80% | 100% | Cannot read the 2 free-text emails, so both fall back safely to human review |
-| Real LLM | _run `triage eval` with your model_ | | | |
+| Run | Extraction accuracy | Final route accuracy | Model's own route correct | Flag accuracy | Avg time per claim |
+|---|---|---|---|---|---|
+| Mock (rule-based, no LLM) | 80% | 80% | n/a | 100% | <0.1 s |
+| **Llama 3.1 8B via Ollama** (local, MacBook Air) | **100%** | **100%** | 70% (7/10) | **100%** | 86 s |
 
-The mock baseline shows why an LLM is useful here: rules only work on the fixed form layout, while an LLM can also read the emails.
+Full reports: [`results/eval_ollama.md`](results/eval_ollama.md), [`results/eval_mock.md`](results/eval_mock.md).
+
+What the results show:
+
+- **The LLM is what makes free-text claims work.** The rule-based mock only reads the fixed form layout and sends both emails to a human; Llama 3.1 extracted every field correctly from the forms *and* the emails.
+- **The guardrails earn their place.** On 3 of 10 claims (CLM-1004, CLM-1005, CLM-1007) the model's own route was wrong, and the deterministic checks corrected it, each one recorded in the audit log. The model alone was right 7/10 times; the full system was right 10/10.
+- **Errors are recoverable.** The audit logs show the model sometimes sends a step with no tool; the loop returns the error and the model recovers on the next turn.
+- **Caveat:** 10 synthetic claims is a small test set. It shows the design works end to end, not production-level accuracy.
 
 ## Project structure
 
