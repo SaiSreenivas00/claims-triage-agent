@@ -1,0 +1,15 @@
+CLAIM NOTIFICATION FORM (synthetic example)
+
+Claim reference: CLM-1001
+Policy number: POL-2001
+Policyholder: Amelia Hart
+Email: amelia.hart@example.com
+Phone: 07700 900123
+Address postcode: LL57 2DG
+Type of claim: Home
+Date of incident: 2026-03-14
+Date reported: 2026-03-16
+Amount claimed (GBP): £2,450.00
+
+What happened:
+A washing machine hose split while we were at work and water damaged the kitchen floor and two lower cupboards. A plumber replaced the hose the same evening.

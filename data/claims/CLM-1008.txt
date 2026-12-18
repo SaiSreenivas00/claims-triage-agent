@@ -1,0 +1,15 @@
+CLAIM NOTIFICATION FORM (synthetic example)
+
+Claim reference: CLM-1008
+Policy number: POL-2008
+Policyholder: Ethan Hughes
+Email: ethan.hughes@example.com
+Phone: 07700 900222
+Address postcode: BS1 5TR
+Type of claim: Motor
+Date of incident: 2026-02-11
+Date reported: 2026-02-12
+Amount claimed (GBP): £3,100.00
+
+What happened:
+A stone hit the windscreen on the motorway and the crack spread across the driver's side. The windscreen and a sensor need replacing.

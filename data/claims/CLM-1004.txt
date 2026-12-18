@@ -1,0 +1,15 @@
+CLAIM NOTIFICATION FORM (synthetic example)
+
+Claim reference: CLM-1004
+Policy number: POL-2004
+Policyholder: Tom Griffiths
+Email: tom.griffiths@example.com
+Phone: 07700 900321
+Address postcode: SA1 8PP
+Type of claim: Home
+Date of incident: 05/03/2026
+Date reported: 06/03/2026
+Amount claimed (GBP): £18,500.00
+
+What happened:
+A fire started in the garage overnight and spread to the utility room. The fire service attended. Tools, a freezer and the garage roof were destroyed.

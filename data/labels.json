@@ -1,0 +1,129 @@
+{
+  "CLM-1001.txt": {
+    "fields": {
+      "claim_id": "CLM-1001",
+      "policy_id": "POL-2001",
+      "claim_type": "home",
+      "incident_date": "2026-03-14",
+      "report_date": "2026-03-16",
+      "amount_claimed": 2450
+    },
+    "route": "FAST_TRACK",
+    "flags": []
+  },
+  "CLM-1002.txt": {
+    "fields": {
+      "claim_id": "CLM-1002",
+      "policy_id": "POL-2002",
+      "claim_type": "motor",
+      "incident_date": "2026-04-02",
+      "report_date": "2026-04-03",
+      "amount_claimed": 8900
+    },
+    "route": "STANDARD_REVIEW",
+    "flags": []
+  },
+  "CLM-1003.txt": {
+    "fields": {
+      "claim_id": "CLM-1003",
+      "policy_id": "POL-2003",
+      "claim_type": "travel",
+      "incident_date": "2026-02-20",
+      "report_date": "2026-02-25",
+      "amount_claimed": 640
+    },
+    "route": "FAST_TRACK",
+    "flags": []
+  },
+  "CLM-1004.txt": {
+    "fields": {
+      "claim_id": "CLM-1004",
+      "policy_id": "POL-2004",
+      "claim_type": "home",
+      "incident_date": "2026-03-05",
+      "report_date": "2026-03-06",
+      "amount_claimed": 18500
+    },
+    "route": "REFER_TO_INVESTIGATOR",
+    "flags": [
+      "NEAR_LIMIT",
+      "NEW_POLICY"
+    ]
+  },
+  "CLM-1005.txt": {
+    "fields": {
+      "claim_id": "CLM-1005",
+      "policy_id": "POL-2005",
+      "claim_type": "motor",
+      "incident_date": "2026-05-10",
+      "report_date": "2026-05-11",
+      "amount_claimed": 3200
+    },
+    "route": "NOT_COVERED",
+    "flags": []
+  },
+  "CLM-1006.txt": {
+    "fields": {
+      "claim_id": "CLM-1006",
+      "policy_id": "POL-2006",
+      "claim_type": "home",
+      "incident_date": "2026-06-01",
+      "report_date": "2026-06-02",
+      "amount_claimed": 1200
+    },
+    "route": "REFER_TO_INVESTIGATOR",
+    "flags": [
+      "FREQUENT_CLAIMS"
+    ]
+  },
+  "CLM-1007.txt": {
+    "fields": {
+      "claim_id": "CLM-1007",
+      "policy_id": "POL-2007",
+      "claim_type": "travel",
+      "incident_date": "2026-04-18",
+      "report_date": "2026-06-30",
+      "amount_claimed": 950
+    },
+    "route": "REFER_TO_INVESTIGATOR",
+    "flags": [
+      "LATE_REPORT"
+    ]
+  },
+  "CLM-1008.txt": {
+    "fields": {
+      "claim_id": "CLM-1008",
+      "policy_id": "POL-2008",
+      "claim_type": "motor",
+      "incident_date": "2026-02-11",
+      "report_date": "2026-02-12",
+      "amount_claimed": 3100
+    },
+    "route": "FAST_TRACK",
+    "flags": []
+  },
+  "CLM-1009.txt": {
+    "fields": {
+      "claim_id": "CLM-1009",
+      "policy_id": "POL-2002",
+      "claim_type": "home",
+      "incident_date": "2026-07-19",
+      "report_date": "2026-07-21",
+      "amount_claimed": 4750
+    },
+    "route": "NOT_COVERED",
+    "flags": []
+  },
+  "CLM-1010.txt": {
+    "fields": {
+      "claim_id": "CLM-1010",
+      "policy_id": "POL-2003",
+      "claim_type": "travel",
+      "incident_date": "2026-07-08",
+      "report_date": "2026-07-09",
+      "amount_claimed": 4200
+    },
+    "route": "FAST_TRACK",
+    "flags": []
+  }
+}

@@ -1,0 +1,14 @@
+From: priya.nair@example.com
+To: claims@example-insurer.co.uk
+Date: 9 July 2026
+Subject: Travel claim - cancelled trip (POL-2003)
+
+Hi there,
+
+Unfortunately I had to cancel my trip to Lisbon yesterday, 8 July 2026, because my
+mother was admitted to hospital. The flights and hotel were non-refundable and came to
+£4,200 in total. Could you please open a claim? I've given it the reference CLM-1010
+as your website asked. My policy is POL-2003.
+
+Kind regards,
+Priya Nair

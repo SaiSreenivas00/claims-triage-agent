@@ -1,0 +1,15 @@
+CLAIM NOTIFICATION FORM (synthetic example)
+
+Claim reference: CLM-1005
+Policy number: POL-2005
+Policyholder: Sofia Rossi
+Email: sofia.rossi@example.com
+Phone: 07700 900654
+Address postcode: B15 2TT
+Type of claim: Motor
+Date of incident: 2026-05-10
+Date reported: 2026-05-11
+Amount claimed (GBP): £3,200
+
+What happened:
+My car was hit while parked on the street overnight. The rear bumper and boot lid are damaged and the other driver did not leave details.

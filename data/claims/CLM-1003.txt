@@ -1,0 +1,15 @@
+CLAIM NOTIFICATION FORM (synthetic example)
+
+Claim reference: CLM-1003
+Policy number: POL-2003
+Policyholder: Priya Nair
+Email: priya.nair@example.com
+Phone: 07700 900789
+Address postcode: CF10 3AT
+Type of claim: Travel
+Date of incident: 2026-02-20
+Date reported: 2026-02-25
+Amount claimed (GBP): £640
+
+What happened:
+My checked suitcase was lost on a return flight and never recovered by the airline. Claiming for clothes and toiletries I had to replace.

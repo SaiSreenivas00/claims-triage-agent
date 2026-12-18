@@ -1,0 +1,15 @@
+CLAIM NOTIFICATION FORM (synthetic example)
+
+Claim reference: CLM-1002
+Policy number: POL-2002
+Policyholder: Daniel Okafor
+Email: daniel.okafor@example.com
+Phone: 07700 900456
+Address postcode: M1 4BT
+Type of claim: Motor
+Date of incident: 02/04/2026
+Date reported: 03/04/2026
+Amount claimed (GBP): 8900
+
+What happened:
+Another driver reversed out of a supermarket space into the side of my car. Both front and rear doors on the passenger side need replacing.

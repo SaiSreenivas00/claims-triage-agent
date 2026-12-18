@@ -1,0 +1,15 @@
+CLAIM NOTIFICATION FORM (synthetic example)
+
+Claim reference: CLM-1006
+Policy number: POL-2006
+Policyholder: Liam Byrne
+Email: liam.byrne@example.com
+Phone: 07700 900987
+Address postcode: LS1 4AP
+Type of claim: Home
+Date of incident: 2026-06-01
+Date reported: 2026-06-02
+Amount claimed (GBP): £1,200
+
+What happened:
+A storm blew several tiles off the roof and rain came through into the spare bedroom ceiling.

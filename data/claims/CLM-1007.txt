@@ -1,0 +1,15 @@
+CLAIM NOTIFICATION FORM (synthetic example)
+
+Claim reference: CLM-1007
+Policy number: POL-2007
+Policyholder: Grace Wong
+Email: grace.wong@example.com
+Phone: 07700 900111
+Address postcode: NE1 7RU
+Type of claim: Travel
+Date of incident: 18/04/2026
+Date reported: 30/06/2026
+Amount claimed (GBP): £950
+
+What happened:
+I fell ill on holiday and had to pay for a doctor's visit and medicine. I only found the receipts recently when unpacking.
